@@ -1,11 +1,11 @@
 [versions]
-agp = "9.5.1"
-kotlin = "2.4.21"
-composeBom = "2026.09.00"
+agp = "9.5.3"
+kotlin = "2.5.0"
+composeBom = "2026.12.00"
 activityCompose = "1.13.0"
 coreKtx = "1.19.1"
 jna = "5.19.1"
-libmpv = "1.0.0"
+libmpv = "1.1.0"
 coroutines = "1.11.0"
 junit = "4.13.2"
 tvprovider = "1.1.0"
@@ -15,14 +15,14 @@ navigation = "2.10.2"
 # Compose Multiplatform and JetBrains' multiplatform builds of Lifecycle and Navigation, for the
 # shared modules (see docs/adr/0006-shared-ui.md). On Android they resolve to the androidx
 # artifacts above; Compose Multiplatform 1.12.2 maps to androidx Compose 1.12.1, the BOM's version.
-composeMultiplatform = "1.12.2"
+composeMultiplatform = "1.13.0"
 lifecycleMultiplatform = "2.11.0"
 navigationMultiplatform = "2.10.0"
 navigationEventMultiplatform = "1.1.0"
 coil = "3.6.3"
 qrcodegen = "1.8.0"
 okhttp = "5.5.1"
-spotless = "8.11.0"
+spotless = "8.12.0"
 ktlint = "1.8.0"
 # Android SDK levels, Java bytecode level and NDK used by every module (see docs/adr/0004-android-baseline.md).
 compileSdk = "37"
